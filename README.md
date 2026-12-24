@@ -10,6 +10,14 @@
 
 A one-page resume with a photo for state civil services and administrative officers. A year ledger puts the years in a wide left column and the postings (office, role and scope in population and budget) at the right, with exam and training lines at the top. A small square photo sits at the top right. Sans headings in peacock blue-green, serif body text, clean spacing.
 
+## Who this is for
+
+A one-page resume with a photo for state civil services and administrative officers.
+
+## Keywords
+
+Gazette resume template, Gazette resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
